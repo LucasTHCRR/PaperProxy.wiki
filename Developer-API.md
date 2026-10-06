@@ -14,8 +14,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly("net.paperstream:paperproxy-api:1.1.1-ALPHA")
-    annotationProcessor("net.paperstream:paperproxy-api:1.1.1-ALPHA")
+    compileOnly("net.paperstream:paperproxy-api:1.2.0-BETA")
+    annotationProcessor("net.paperstream:paperproxy-api:1.2.0-BETA")
 }
 ```
 
@@ -37,7 +37,7 @@ Maven:
   <dependency>
     <groupId>net.paperstream</groupId>
     <artifactId>paperproxy-api</artifactId>
-    <version>1.1.1-ALPHA</version>
+    <version>1.2.0-BETA</version>
     <scope>provided</scope>
   </dependency>
 </dependencies>
@@ -59,7 +59,7 @@ pp.async(() -> database.save(player));
 
 ## Parties
 
-Needs PaperProxy 1.1.1 or newer.
+Needs PaperProxy 1.2.0-BETA or newer.
 
 ```java
 PartyManager parties = PaperProxy.get().getParties();
