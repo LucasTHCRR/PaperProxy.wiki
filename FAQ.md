@@ -16,7 +16,7 @@ Java 25, like current Velocity.
 The same as Velocity. With `/pp via install` you can add ViaVersion for more.
 
 **Is it stable?**
-It is an alpha. Features are tested on a test network, not yet on large production networks. Please report problems.
+1.2.1 is the first release. Everything is tested on a test network, also with real clients, but not yet on large production networks. Please report problems.
 
 **Why is the jar so small?**
 The small jar downloads its libraries on the first start and checks each file against its SHA-256. Use the `-full` jar for servers without internet access.
