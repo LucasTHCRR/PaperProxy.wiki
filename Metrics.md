@@ -26,7 +26,7 @@ username = "PaperProxy"
 events = ["proxy", "health", "antibot", "maintenance", "update", "restart", "punish"]
 ```
 
-Create the webhook in Discord under channel settings, Integrations, Webhooks.
+Create the webhook in Discord under channel settings, Integrations, Webhooks. The URL can also be `"${env:NAME}"` or `"file:path"`. The texts are in `messages.yml` under `paperproxy.discord` and can be changed or translated.
 
 ## bStats
 

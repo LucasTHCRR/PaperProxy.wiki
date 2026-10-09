@@ -14,8 +14,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly("net.paperstream:paperproxy-api:1.2.1-RELEASE")
-    annotationProcessor("net.paperstream:paperproxy-api:1.2.1-RELEASE")
+    compileOnly("net.paperstream:paperproxy-api:1.2.2-RELEASE")
+    annotationProcessor("net.paperstream:paperproxy-api:1.2.2-RELEASE")
 }
 ```
 
@@ -37,7 +37,7 @@ Maven:
   <dependency>
     <groupId>net.paperstream</groupId>
     <artifactId>paperproxy-api</artifactId>
-    <version>1.2.1-RELEASE</version>
+    <version>1.2.2-RELEASE</version>
     <scope>provided</scope>
   </dependency>
 </dependencies>
