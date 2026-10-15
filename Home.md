@@ -13,6 +13,7 @@ PaperProxy is a Minecraft proxy that runs **Velocity plugins and BungeeCord/Wate
 ## Features
 
 - [BungeeCord Plugins](BungeeCord-Plugins)
+- [Tested Plugins](Tested-Plugins): what was tested, and how thoroughly
 - [Forwarding and PaperGuard](Forwarding-and-PaperGuard)
 - [Network Features](Network-Features): groups, queues, /hub, limbo, parties, restarts
 - [Multi Proxy Sync](Multi-Proxy-Sync)

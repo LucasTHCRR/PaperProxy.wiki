@@ -22,6 +22,10 @@ The layer runs in its own class loader and only starts when a BungeeCord plugin 
 
 Such calls log a clear message naming the plugin.
 
+## Tested plugins
+
+See [Tested Plugins](Tested-Plugins) for which plugins were tested and how thoroughly.
+
 ## Checking plugins
 
 The [Plugin Checker](https://opaperstream.github.io/PaperProxy/) scans your jars in the browser (nothing is uploaded) and tells you which plugins will work.
