@@ -28,4 +28,4 @@ See [Tested Plugins](Tested-Plugins) for which plugins were tested and how thoro
 
 ## Checking plugins
 
-The [Plugin Checker](https://opaperstream.github.io/PaperProxy/) scans your jars in the browser (nothing is uploaded) and tells you which plugins will work.
+The [Plugin Checker](https://lucasthcrr.github.io/PaperProxy/) scans your jars in the browser (nothing is uploaded) and tells you which plugins will work.

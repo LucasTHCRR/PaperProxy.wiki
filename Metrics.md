@@ -15,7 +15,7 @@ Keep `bind` on `127.0.0.1` or a private address. The endpoint has no password.
 
 ## Grafana
 
-Import [`docs/grafana/paperproxy-dashboard.json`](https://github.com/OPaperStream/PaperProxy/blob/main/docs/grafana/paperproxy-dashboard.json) and pick your Prometheus data source.
+Import [`docs/grafana/paperproxy-dashboard.json`](https://github.com/LucasTHCRR/PaperProxy/blob/main/docs/grafana/paperproxy-dashboard.json) and pick your Prometheus data source.
 
 ## Discord webhook
 

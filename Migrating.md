@@ -10,7 +10,7 @@ Going back is the same step in reverse. PaperProxy only adds its own files (`pap
 
 ## From BungeeCord or Waterfall
 
-1. Check your plugins with the [Plugin Checker](https://opaperstream.github.io/PaperProxy/).
+1. Check your plugins with the [Plugin Checker](https://lucasthcrr.github.io/PaperProxy/).
 2. Copy your BungeeCord plugins into `plugins/` of PaperProxy.
 3. Add your servers to `velocity.toml` under `[servers]` and the order under `try`.
 4. Forwarding: modern forwarding is the secure choice for Paper 1.13+ backends. For older backends that only support BungeeCord forwarding, use PaperGuard. See [Forwarding and PaperGuard](Forwarding-and-PaperGuard).

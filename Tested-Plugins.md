@@ -8,7 +8,7 @@ Which plugins were tested on PaperProxy, and **how thoroughly**. "It loads" and 
 | **Basic** | Like Loads, plus its commands were run from the console and by a player without permissions |
 | **Full** | Commands, permissions, server switches and reconnects tested with real players |
 
-Not listed does not mean broken, only untested. Check BungeeCord plugins first with the [Plugin Checker](https://opaperstream.github.io/PaperProxy/).
+Not listed does not mean broken, only untested. Check BungeeCord plugins first with the [Plugin Checker](https://lucasthcrr.github.io/PaperProxy/).
 
 **How the automatic tests work:** every plugin gets its own fresh proxy with two Paper backends. The test records which commands the plugin registers and runs each one from the console. Then a bot without permissions joins, chats, runs the same commands, switches between both backends, leaves and joins again. Every error in the log is checked by hand.
 
@@ -99,7 +99,7 @@ Velocity plugins run as on Velocity; PaperProxy does not change their API.
 
 ## Add your results
 
-Tested a plugin? Tell us on [Discord](https://dc.gg/paperstream) or in an [issue](https://github.com/OPaperStream/PaperProxy/issues) with:
+Tested a plugin? Tell us on [Discord](https://dc.gg/paperstream) or in an [issue](https://github.com/LucasTHCRR/PaperProxy/issues) with:
 
 - plugin name, version and download link
 - PaperProxy version (`/paperproxy`)

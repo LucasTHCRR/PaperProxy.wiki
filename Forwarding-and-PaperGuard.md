@@ -16,7 +16,7 @@ PaperGuard is signed, replay-proof forwarding for servers that cannot use modern
 
 - Every login is signed with HMAC-SHA256 over all player data, the target server name, a timestamp and a one-time nonce.
 - Each server gets its own key, derived from the proxy's secret. A leaked key only affects that one server.
-- The backend plugin [PaperGuard](https://github.com/OPaperStream/PaperGuard) (Paper 1.12.2+, Folia) checks the signature and **rejects everyone while it is not configured**.
+- The backend plugin [PaperGuard](https://github.com/LucasTHCRR/PaperGuard) (Paper 1.12.2+, Folia) checks the signature and **rejects everyone while it is not configured**.
 - Replayed, expired, modified or foreign logins are rejected.
 
 ### Setup
