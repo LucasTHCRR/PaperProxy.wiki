@@ -86,7 +86,7 @@ When the proxy stops, 1.20.5+ clients are handed to this address instead of bein
 
 ## Player limit
 
-`limits.max-players` in `paperproxy.toml` caps the whole network (since 1.2.5-BETA). Velocity itself has no limit, `show-max-players` only changes the number in the server list. Players with `paperproxy.limit.bypass` can always join, the server list shows the limit as the maximum. The kick message is `limit.full` in `messages.yml`.
+`limits.max-players` in `paperproxy.toml` caps the whole network (since 1.2.5-BETA). Velocity itself has no limit, `show-max-players` only changes the number in the server list. Players with `paperproxy.limit.bypass` can always join, the server list shows the limit as the maximum. `/pp limit <players|off>` changes it live and saves the file. The kick message is `limit.full` in `messages.yml`.
 
 ## Other
 
