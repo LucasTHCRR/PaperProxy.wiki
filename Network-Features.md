@@ -84,6 +84,10 @@ When the proxy stops, 1.20.5+ clients are handed to this address instead of bein
 
 `/pp maintenance on|off [server]` for the whole network or one server, with a whitelist. Health checks skip offline servers and tell staff with `paperproxy.notify.health`.
 
+## Player limit
+
+`limits.max-players` in `paperproxy.toml` caps the whole network (since 1.2.5-BETA). Velocity itself has no limit, `show-max-players` only changes the number in the server list. Players with `paperproxy.limit.bypass` can always join, the server list shows the limit as the maximum. The kick message is `limit.full` in `messages.yml`.
+
 ## Other
 
 - **Hidden commands**: `[tab-complete] hidden-commands = ["server", "plugins"]` removes them from tab completion. `paperproxy.tabcomplete.bypass` still sees them.

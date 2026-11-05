@@ -25,6 +25,7 @@
 | Permission | Effect |
 |---|---|
 | `paperproxy.maintenance.bypass` | join during maintenance |
+| `paperproxy.limit.bypass` | join when the network is full (`limits.max-players`) |
 | `paperproxy.notify.health` | told when servers go down or come back |
 | `paperproxy.notify.antibot` | told about bot attacks |
 | `paperproxy.update` | update notice on join |
