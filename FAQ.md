@@ -21,5 +21,8 @@ The same as Velocity. With `/pp via install` you can add ViaVersion for more.
 **Why is the jar so small?**
 The small jar downloads its libraries on the first start and checks each file against its SHA-256. Use the `-full` jar for servers without internet access.
 
+**Why is there only one log file per day?**
+Since 1.2.5-BETA a restart appends to `logs/latest.log` instead of packing a new archive, a `Proxy start` line marks each start. Packed logs older than 30 days are deleted. Start the proxy with `-Dpaperproxy.log.keepDays=<days>` to keep them longer, `-Dpaperproxy.log.maxSize=200MB` for a different size limit, or `-Dpaperproxy.log.rollOnStartBytes=1` for one file per start like Velocity.
+
 **Where do I report bugs?**
 On [GitHub](https://github.com/LucasTHCRR/PaperProxy/issues), [Codeberg](https://codeberg.org/LucasTHCR/PaperProxy/issues) or [Discord](https://dc.gg/paperstream).
