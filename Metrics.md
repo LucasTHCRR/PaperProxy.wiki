@@ -13,6 +13,18 @@ The endpoint is `http://<bind>:<port>/metrics`. It shows players per proxy, serv
 
 Keep `bind` on `127.0.0.1` or a private address. The endpoint has no password.
 
+## Status as JSON
+
+Since 1.2.5-BETA the same port also answers `http://<bind>:<port>/status` with JSON for status pages, website widgets and bots:
+
+```json
+{"online":42,"max":100,"maintenance":false,
+ "servers":[{"name":"lobby","online":true,"players":30,"queue":0,"maintenance":false}],
+ "version":"1.2.5-BETA","uptime_seconds":86400}
+```
+
+`max` is `limits.max-players`, or `show-max-players` from `velocity.toml` when there is no limit. With network sync there is also `network_online`. Player names are never included. The answer allows requests from any website (CORS), so a status page can fetch it directly through a reverse proxy.
+
 ## Grafana
 
 Import [`docs/grafana/paperproxy-dashboard.json`](https://github.com/LucasTHCRR/PaperProxy/blob/main/docs/grafana/paperproxy-dashboard.json) and pick your Prometheus data source.
